@@ -1,5 +1,7 @@
 # Hackathon IA Aplicada · Congreso Social UC 2026 · Desafío 2 · Ninguno se queda atrás
 
+> **English summary.** Reference prototypes for Challenge 2 (first-year dropout in technical higher education) of the Applied AI Hackathon at Congreso Social UC 2026, prepared by the mentors. All data is synthetic. The rest of this document is in Spanish.
+
 Prototipos de referencia del Desafío 2 (deserción en primer año de educación superior técnico-profesional), preparados por los mentores. Muestran una forma posible de resolver el desafío con IA y con sus protecciones éticas funcionando. Cada equipo puede mejorarlos, adaptarlos o construir su propia solución, y se usan sobre todo en la Etapa 3 · Diseño ([Etapas de la jornada](desafio2/docs/Etapas_jornada_Desafio2.md)). Para copiar el código y publicar una versión propia está la [guía para equipos](docs/TUTORIAL_FORK.md). Los prototipos se adaptan a un usuario desde una planilla de Google, sin programar, con la misma lógica que los del Desafío 3: código y clave por equipo, pestaña `config`, pestaña de extras con fila EJEMPLO, botón "Recargar configuración" y 120 consultas a la IA por equipo.
 
 **Todos los datos son ficticios.**
